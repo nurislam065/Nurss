@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Будешь моей валентинкой?</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконка -->
+    <link rel="Icon" href="images/heart.gif" type="image/gif">
+</head>
+<body>
+    <div class="hearts"></div>
+    <div class="container">
+        <!-- Шаг 1 -->
+        <div class="step active" id="step1">
+            <img src="images/AshSnow.gif" alt="Милый кот" class="cat-img">
+            <h1>Сегодня не обычный день</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="goToStep2()">Чувствую</button>
+                <button class="btn btn-no" onmouseover="moveButton(this)" onclick="moveButton(this)">Почему?</button>
+            </div>
+        </div>
+
+        <!-- Шаг 2 -->
+        <div class="step" id="step2">
+            <img src="images/are u sure.gif" alt="Милый влюбленный кот" class="cat-img">
+            <h1>Сегодня 14 февраля<br>и ровно 2 года, как мы общаемся</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="goToStep3()">Как быстро прошло…</button>
+                <button class="btn btn-no" onmouseover="moveButton(this)" onclick="moveButton(this)">Не правда</button>
+            </div>
+        </div>
+
+        <!-- Шаг 3 -->
+        <div class="step" id="step3">
+            <img src="images/Hugging.gif" alt="Милый влюбленный кот" class="cat-img">
+            <h1>За это время<br>ты стала частью моего жизни</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="goToStep4()">ты тожее🥹</button>
+            </div>
+        </div>
+
+        <!-- Шаг 4 -->
+        <div class="step" id="step4">
+            <img src="images/Hugging.gif" alt="Мысли рядом" class="cat-img">
+            <h1>Иногда можно чувствовать человека близким,<br>даже не находясь рядом</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="goToStep5()">Это правда</button>
+            </div>
+        </div>
+
+        <!-- Шаг 5 -->
+        <div class="step" id="step5">
+            <img src="images/kisses.gif" alt="Мысли рядом" class="cat-img">
+            <h1>Сейчас я не могу быть рядом,<br>но мыслями часто рядом с тобой</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="goToStep6()">Я чувствую…</button>
+            </div>
+        </div>
+
+        <!-- Шаг 6 -->
+        <div class="step" id="step6">
+            <img src="images/AshSnow.gif" alt="Сказать" class="cat-img">
+            <h1>Поэтому сегодня хочу просто сказать</h1>
+            <div class="buttons">
+                <button class="btn btn-yes" onclick="finalStep()">Скажи</button>
+            </div>
+        </div>
+
+        <div class="final-message">
+            <img src="images/kisses.gif" alt="Финал" class="cat-img">
+            <h2>С 14 февраля ❤️</h2>
+            <p>2 года назад всё началось с простого общения,<br>а сегодня ты стала для меня особенным человеком</p>
+            <p><strong>Расстояние — временно</strong></p>
+            <p>📅 Наш день ещё впереди<br>🤍 С теплом к тебе</p>
+        </div>
+
+        <a href="https://www.instagram.com/_nuriiss__?igsh=MTVxZXFjN2Q4d2M1NA==" class="facebook-btn" target="_blank">
+            Напиши мне здесь💌
+        </a>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+            
+
+        
